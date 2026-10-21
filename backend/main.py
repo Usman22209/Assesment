@@ -9,6 +9,8 @@ from pathlib import Path
 import uvicorn
 
 from dotenv import load_dotenv
+import utils.transport
+import utils.session
 load_dotenv()
 
 # Ensure repository root is on sys.path
